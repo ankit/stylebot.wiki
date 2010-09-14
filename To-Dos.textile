@@ -1,7 +1,3 @@
 * Find a way to distinguish / highlight the elements that will be affected by any change in property values in the widget. Current implementation in 'expose' branch.
 
-* Decide upon widget positioning: How should the widget be positioned? Maybe allow user to manually reposition the widget left/right and not move it automatically when the user selects an element.
-
 * Flexible selector generation.
-
-* Blacklist of URLs on which keyboard shortcut is disabled.

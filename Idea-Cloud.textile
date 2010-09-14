@@ -1,3 +1,5 @@
+You're welcome to add any crazy ideas to the list!
+
 A list of random ideas that may or may not be implemented in the future: 
 
 * *Using keyboard navigation to select elements*: Using arrow keys to traverse between DOM elements and pressing enter to select a element and start editing its custom CSS styles.

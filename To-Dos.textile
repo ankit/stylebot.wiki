@@ -2,10 +2,6 @@
 
 * Decide upon widget positioning: How should the widget be positioned? Maybe allow user to manually reposition the widget left/right and not move it automatically when the user selects an element.
 
-* Either provide a slider for size fields in widget or provide a select box to select unit i.e. 'px', 'em', etc.
-
 * Flexible selector generation.
 
 * Blacklist of URLs on which keyboard shortcut is disabled.
-
-* Ability to reset the styles applied to a selector. Also, reset all styles applied to a page.

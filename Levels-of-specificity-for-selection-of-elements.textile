@@ -1,0 +1,19 @@
+**Low:**
+
+Returns tag name of element.
+
+**Medium:**
+
+* If an element has a class, <code>tag.class</code> is returned.
+	
+* If a element doesn't have a class, but has an ID, <code>#id</code> is returned.
+	
+* If none of the above, the above two steps are applied to the parent of the element. This maybe done upto 2 times. 
+  The selector then becomes: <code>parent-selector child-selector</code>
+
+**High:**
+
+* If element has an ID, <code>#id</code> is returned.
+
+* If element has a class, its selector becomes <code>tag.class</code> and these two steps are applied to its parent. This is done only one time.
+  The selector then becomes: <code>parent-selector child-selector</code>

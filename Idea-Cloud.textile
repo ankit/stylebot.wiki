@@ -12,3 +12,5 @@ A list of random ideas that may or may not be implemented in the future:
 ** Only select that specific element (using _id_?)
 ** Select elements that have the same _class_
 ** Select elements that have the same _tag_
+
+* Simple way (via gist for example) to share your settings for a site

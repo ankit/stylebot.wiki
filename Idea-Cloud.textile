@@ -1,11 +1,9 @@
 You're welcome to add any crazy ideas to this list!
 
-* *Using keyboard navigation to select elements*: Using arrow keys to traverse between DOM elements and pressing enter to select a element and start editing its custom CSS styles.
-
-* *A way to select multiple elements*: One way might be by pressing _Shift_ and clicking on elements.
-
-* *Allow user to choose between different selectors*: Allow the user to choose between a couple of possible selectors for the selected element. For example, one selector may use the ID of the element and the other selector uses the class of the element.
-
 * *Sharing*: Simple way (via gist for example) to share your settings for a site
 
 * Add width and height properties to the Basic Mode (under layout)
+
+* *Allow user to choose between different selectors*: Allow the user to choose between a couple of possible selectors for the selected element. For example, one selector may use the ID of the element and the other selector uses the class of the element.
+
+* *Using keyboard navigation to select elements*: Using arrow keys to traverse between DOM elements and pressing enter to select a element and start editing its custom CSS styles.

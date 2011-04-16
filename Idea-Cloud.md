@@ -6,6 +6,11 @@ You're welcome to add any crazy ideas to this list!
 * Add width and height properties to the Basic Mode (under layout)
 
 * **Allow user to choose between different selectors**: Allow the user to choose between a couple of possible selectors for the selected element. For example, one selector may use the ID of the element and the other selector uses the class of the element.
+* * One way to do this, when you have selected an element, the dropdown list could contain alternate matching forms, something like this for a _textarea_ **#foo**:
+ * #foo
+ * <- back to list
+ * div >textarea
+ * ...
 
 * **Export a style as a userscript**: So that you can use it on other browsers
 

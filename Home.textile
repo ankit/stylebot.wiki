@@ -1,3 +1,6 @@
 Welcome to the stylebot wiki!
 
-Maybe you could read our "Pattern Guide":https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide!
+* Read our "Pattern Guide":https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide!
+* Read the note about "Levels of specificity for selection of elements":https://github.com/ankit/stylebot/wiki/Levels-of-specificity-for-selection-of-elements
+
+If you want to contribute, please visit our "Idea Cloud":https://github.com/ankit/stylebot/wiki/Idea-Cloud and our "To Do List":https://github.com/ankit/stylebot/wiki/To-Dos

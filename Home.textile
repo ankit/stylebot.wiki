@@ -1,1 +1,3 @@
 Welcome to the stylebot wiki!
+
+Maybe you could read our [Pattern Guide](https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide)!

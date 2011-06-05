@@ -1,6 +1,7 @@
-Welcome to the stylebot wiki!
+Welcome to the Stylebot wiki!
 
-* Read our "Pattern Guide":https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide!
-* Read the note about "Levels of specificity for selection of elements":https://github.com/ankit/stylebot/wiki/Levels-of-specificity-for-selection-of-elements
+* "Pattern Guide":https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide
+* "Code Styling Rules":https://github.com/ankit/stylebot/wiki/Code-Styling-Rules
+* "Levels of specificity for selection of elements":https://github.com/ankit/stylebot/wiki/Levels-of-specificity-for-selection-of-elements
 
-If you want to contribute, please visit our "Idea Cloud":https://github.com/ankit/stylebot/wiki/Idea-Cloud and our "To Do List":https://github.com/ankit/stylebot/wiki/To-Dos
+Want to contribute? Checkout our "issues list":https://github.com/ankit/stylebot/issues. If you're facing an issue or have a feature idea, post it there. Or if you're developer, pick a bug/feature to work on.

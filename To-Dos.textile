@@ -1,3 +1,0 @@
-* Find a way to distinguish / highlight the elements that will be affected by any change in property values in the widget. Current implementation in 'expose' branch.
-
-* Flexible selector generation.

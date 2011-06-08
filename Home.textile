@@ -1,6 +1,6 @@
 Welcome to the Stylebot wiki!
 
-* "Pattern Guide":https://github.com/ankit/stylebot/wiki/Stylebot's-Pattern-Guide
+* "Pattern Guide":https://github.com/ankit/stylebot/wiki/Pattern-Guide
 * "Code Styling Rules":https://github.com/ankit/stylebot/wiki/Code-Styling-Rules
 * "Levels of specificity for selection of elements":https://github.com/ankit/stylebot/wiki/Levels-of-specificity-for-selection-of-elements
 

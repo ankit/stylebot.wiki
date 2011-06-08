@@ -1,6 +1,6 @@
 # Stylebot Pattern Syntax
 
-Stylebot only runs for urls with the **http** or **https** protocol for now.
+Stylebot only runs for URLs with the **http** or **https** protocol for now.
 
 ## Basic Patterns
 This is simply a partial string of the URL we want to match.

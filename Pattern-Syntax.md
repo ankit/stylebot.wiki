@@ -1,4 +1,4 @@
-# Stylebot Pattern Syntax
+# Pattern Syntax
 
 Stylebot only runs for URLs with the **http** or **https** protocol for now.
 

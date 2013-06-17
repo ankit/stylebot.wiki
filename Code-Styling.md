@@ -1,8 +1,8 @@
 ## Indentation
-Use 4 Spaces, Soft Tabs.
+2 Spaces, Soft Tabs.
 
 ## Comments
-For JSDoc comments, *always* use `/* */`. For example:
+JSDoc comments, use `/* */`. Example:
 
 ```javascript
 /**
@@ -14,7 +14,9 @@ For JSDoc comments, *always* use `/* */`. For example:
 Use `//` for inline comments and comments that are only a few lines long.
 
 ## Blank Lines
-Blank lines should have **no spaces**. If you use TextMate, use [this bundle](https://github.com/glennr/uber-glory-tmbundle). 
+Linkes should have no trailing spaces.
+In Sublime Text, set ```trim_trailing_white_space_on_save``` to ```true``` in preferences.
+In TextMate, use [this bundle](https://github.com/glennr/uber-glory-tmbundle). 
 
 ## Line Length Limit
 There is no hard set limit for this. Just make sure it is readable.
@@ -25,4 +27,3 @@ Visit the official [jsdoc-toolkit reference](http://code.google.com/p/jsdoc-tool
 ## Everything else
 For everything else, follow the rules in the Google JavaScript Style Guide:
 http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
-Also, we also use the [Closure Linter](http://code.google.com/closure/utilities/) utility to check our files to avoid common issues.
